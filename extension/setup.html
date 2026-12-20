@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>ヘイ、クロードの設定</title>
+<link rel="stylesheet" href="style.css">
+<main>
+  <h1>「ヘイ、クロード」で音声チャットを始める</h1>
+  <p class="note">Anthropicとは関係のない、非公式の拡張機能です。claude.ai のアカウントが必要です。</p>
+
+  <section>
+    <h2>マイクの音の扱い</h2>
+    <ul>
+      <li>待ち受けをオンにしている間、合言葉を聞き取るためにマイクを使い続けます。ほかに使うのは、最初の許可の確認と、下の「音が入るか試す」を押したとき(約8秒)だけです。</li>
+      <li>聞き取りはChromeに内蔵の音声認識で、このPCの中だけで行います。音も、書き取った文字も、保存したり外に送ったりしません。</li>
+      <li>合言葉を聞き取ると claude.ai の新しいチャットを開き、音声ボタンを押します。そのあとの会話の声は claude.ai が扱います。</li>
+    </ul>
+    <button id="begin">内容を確認して始める</button>
+    <p id="progress" role="status"></p>
+  </section>
+
+  <section>
+    <h2>待ち受け</h2>
+    <label class="switch"><input type="checkbox" id="enabled" disabled>「ヘイ、クロード」を待ち受ける</label>
+    <label class="switch"><input type="checkbox" id="sound">聞き取ったら音で知らせる</label>
+    <p id="state" role="status"></p>
+  </section>
+
+  <section>
+    <h2><label for="mic">マイク</label></h2>
+    <select id="mic" disabled><option value="">Chromeの既定のマイク</option></select>
+    <p><button id="test" class="plain" disabled>音が入るか試す</button></p>
+    <meter id="level" min="0" max="1" low="0.05" value="0" aria-label="マイクの音の大きさ" hidden></meter>
+    <p class="note">話しても動かないときは、別のマイクや「ステレオ ミキサー」が選ばれていないか確かめてください。claude.ai での会話に使うマイクは、Chromeの設定(プライバシーとセキュリティ → サイトの設定 → マイク)で選びます。</p>
+  </section>
+
+  <section>
+    <h2>使い方</h2>
+    <ul>
+      <li>Chromeを起動している間だけ使えます。Chromeを閉じると待ち受けも止まります。</li>
+      <li>初めて音声チャットを始めるときは、claude.ai の画面でもマイクの許可が必要です。</li>
+      <li>うまく始められなかったときは、ツールバーのアイコンに「!」が付きます。見えるように、拡張機能の一覧(パズルのアイコン)からピン留めしておくと便利です。</li>
+      <li>会話を終えるときは、claude.ai の画面で「停止」を押します。</li>
+    </ul>
+  </section>
+</main>
+<script type="module" src="setup.js"></script>
+</html>

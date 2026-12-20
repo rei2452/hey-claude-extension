@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<title>ヘイ、クロード</title>
+<link rel="stylesheet" href="style.css">
+<body class="popup">
+  <div class="row">
+    <h1>ヘイ、クロード</h1>
+    <label class="switch"><input type="checkbox" id="enabled">待ち受け</label>
+  </div>
+  <p id="state" role="status"></p>
+  <p id="result" class="note" hidden></p>
+  <div class="row">
+    <button id="start">今すぐ始める</button>
+    <button id="setup" class="plain">設定</button>
+  </div>
+  <p class="note">Anthropicとは関係のない非公式の拡張機能です</p>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "ヘイ、クロード - 声で音声チャット開始(非公式)",
+  "short_name": "ヘイ、クロード",
+  "version": "1.0.0",
+  "description": "「ヘイ、クロード」と言うと、claude.ai の音声チャットを始めます。声の聞き取りはPCの中だけで行います。Anthropicとは関係のない非公式の拡張機能です。",
+  "minimum_chrome_version": "139",
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "action": { "default_popup": "popup.html", "default_title": "ヘイ、クロード" },
+  "options_page": "setup.html",
+  "background": { "service_worker": "background.js", "type": "module" },
+  "permissions": ["alarms", "offscreen", "scripting", "storage"],
+  "host_permissions": ["https://claude.ai/*"],
+  "incognito": "not_allowed"
+}
